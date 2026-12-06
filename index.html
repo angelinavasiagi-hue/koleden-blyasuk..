@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Коледен Блясък | Козметика и подаръци</title>
+<style>
+:root{--red:#922d43;--pink:#f8e8eb;--gold:#d8b46a;--ink:#432b30;--muted:#806d70;--cream:#fffaf7}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+header{background:var(--red);color:#fff7ee;text-align:center;padding:15px 20px 28px;border-bottom:5px solid var(--gold)}
+.topline{font:12px Arial,sans-serif;letter-spacing:3px;color:#f4dce0}.brand{font-size:clamp(34px,7vw,62px);letter-spacing:2px;margin:12px 0 4px}.tagline{font:15px Arial,sans-serif;color:#f9e9e9}
+nav{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;padding:14px;background:#fff;color:var(--red);font:13px Arial,sans-serif;letter-spacing:1px}nav a{color:inherit;text-decoration:none}
+.hero{max-width:1100px;margin:28px auto;padding:24px;display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}.hero-copy{padding:20px}.eyebrow{color:var(--red);font:12px Arial,sans-serif;letter-spacing:3px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:12px 0;color:var(--red)}.hero p{font:16px/1.7 Arial,sans-serif;color:var(--muted)}.cta{display:inline-block;margin-top:12px;background:var(--red);color:white;text-decoration:none;padding:14px 22px;border-radius:3px;font:13px Arial,sans-serif;letter-spacing:1px}
+.hero-art{min-height:300px;border-radius:8px;background:linear-gradient(145deg,#f6dce1,#fff5e8 55%,#e9c5cb);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:'✦';position:absolute;color:#fff;font-size:70px;opacity:.65}.hero-art:before{top:15px;left:25px}.hero-art:after{bottom:15px;right:30px}.gift{font-size:90px;filter:drop-shadow(0 10px 12px #9b536344)}.hero-art strong{display:block;color:var(--red);font-size:24px;margin-top:10px}.hero-art span{font:13px Arial,sans-serif;color:#80535c}
+.section{max-width:1100px;margin:30px auto;padding:0 24px}.section-title{text-align:center;color:var(--red);font-size:32px;margin-bottom:8px}.section-sub{text-align:center;color:var(--muted);font:14px Arial,sans-serif;margin:0 0 25px}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{background:white;border:1px solid #f0dfe1;padding:12px;border-radius:7px}.photo{height:180px;background:linear-gradient(135deg,#f9e7e9,#fff6ed);display:flex;align-items:center;justify-content:center;font-size:58px;border-radius:4px;color:#a65a6b}.product h3{font-size:18px;margin:13px 0 6px}.product p{font:13px/1.5 Arial,sans-serif;color:var(--muted);min-height:38px}.price{font: bold 16px Arial,sans-serif;color:var(--red);margin:10px 0}.product button,.checkout{border:0;background:var(--red);color:white;padding:11px 12px;width:100%;border-radius:3px;cursor:pointer;font:13px Arial,sans-serif}.product button:hover,.cta:hover,.checkout:hover{background:#712033}
+.cart{max-width:1100px;margin:30px auto;padding:22px 24px;background:#fff;border:1px solid #eedadd;border-radius:7px}.cart h2{color:var(--red);margin:0 0 12px}.cartline{display:flex;justify-content:space-between;gap:12px;font:14px Arial,sans-serif;padding:8px 0;border-bottom:1px solid #f3e8e9}.cart-total{font:bold 17px Arial,sans-serif;text-align:right;margin:15px 0}.empty{font:14px Arial,sans-serif;color:var(--muted)}.note{font:12px/1.6 Arial,sans-serif;color:var(--muted);margin-top:12px}
+footer{margin-top:45px;background:#76283a;color:#fff0ee;text-align:center;padding:28px 20px;font:13px/1.8 Arial,sans-serif}footer strong{font:22px Georgia,serif;letter-spacing:1px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;margin:10px auto}.hero-copy{padding:8px}.products{grid-template-columns:repeat(2,1fr)}.photo{height:145px}}
+@media(max-width:420px){.products{grid-template-columns:1fr}.photo{height:190px}}
+</style></head>
+<body>
+<header><div class="topline">✦ ПРАЗНИЧНА КОЛЕКЦИЯ ✦</div><div class="brand">Коледен Блясък</div><div class="tagline">Малко вълшебство във всеки подарък</div></header>
+<nav><a href="#nachalo">НАЧАЛО</a><a href="#produkti">ПРОДУКТИ</a><a href="#kolichka">КОЛИЧКА 🛍</a><a href="#kontakt">КОНТАКТИ</a></nav>
+<main id="nachalo"><section class="hero"><div class="hero-copy"><div class="eyebrow">ПОДАРИ СИ ПРАЗНИЧНО НАСТРОЕНИЕ</div><h1>Красота, опакована с любов.</h1><p>Открий малки съкровища за теб и любимите ти хора. Разгледай празничната ни колекция и избери своя любим продукт.</p><a class="cta" href="#produkti">РАЗГЛЕДАЙ ПРОДУКТИТЕ</a></div><div class="hero-art"><div><div class="gift">🎁</div><strong>Коледна магия</strong><span>Празнични идеи за подарък</span></div></div></section>
+<section class="section" id="produkti"><h2 class="section-title">Нашите предложения</h2><p class="section-sub">Добави своите снимки, описания и актуални цени.</p><div class="products" id="productGrid"></div></section>
+<section class="cart" id="kolichka"><h2>Твоята количка 🛍</h2><div id="cartItems" class="empty">Все още няма добавени продукти.</div><div id="cartTotal" class="cart-total"></div><button class="checkout" onclick="alert('Това е демонстрационен сайт. За реални поръчки е нужно да настроиш начин за приемане на поръчки и плащания.')">Продължи към поръчка</button><div class="note">Демонстрационна количка — не приема и не изпраща реални поръчки или плащания.</div></section></main>
+<footer id="kontakt"><strong>Коледен Блясък</strong><br>Красота с празнично настроение ✨<br>Добави тук имейл или профил за контакт.</footer>
+<script>
+// Смени имената, описанията и цените с твоите продукти.
+const products=[
+ {name:'Твоят продукт 1',desc:'Добави кратко описание на продукта.',price:0,emoji:'🎀'},
+ {name:'Твоят продукт 2',desc:'Добави кратко описание на продукта.',price:0,emoji:'💄'},
+ {name:'Твоят продукт 3',desc:'Добави кратко описание на продукта.',price:0,emoji:'🧴'},
+ {name:'Твоят продукт 4',desc:'Добави кратко описание на продукта.',price:0,emoji:'🎁'}
+];
+const cart=[];const money=n=>n.toFixed(2).replace('.',',')+' лв.';
+function renderProducts(){document.getElementById('productGrid').innerHTML=products.map((p,i)=>`<article class="product"><div class="photo">${p.emoji}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="price">${p.price?money(p.price):'Добави цена'}</div><button onclick="addToCart(${i})">Добави в количката</button></article>`).join('')}
+function addToCart(i){cart.push(i);renderCart()}
+function renderCart(){const el=document.getElementById('cartItems');if(!cart.length){el.className='empty';el.textContent='Все още няма добавени продукти.';document.getElementById('cartTotal').textContent='';return}el.className='';const counts={};cart.forEach(i=>counts[i]=(counts[i]||0)+1);el.innerHTML=Object.entries(counts).map(([i,q])=>`<div class="cartline"><span>${products[i].name} × ${q}</span><strong>${products[i].price?money(products[i].price*q):'Цена не е зададена'}</strong></div>`).join('');document.getElementById('cartTotal').textContent='Общо: '+money(cart.reduce((s,i)=>s+products[i].price,0))}
+renderProducts();
+</script></body></html>
